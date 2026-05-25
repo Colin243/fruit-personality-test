@@ -1,0 +1,15 @@
+<svg width="256" height="256" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <rect width="32" height="32" fill="#fff8e6"/>
+  <path d="M6 10H26V13H25V17H23V21H20V24H12V22H9V18H7V14H6Z" fill="#5fb96b" stroke="#3a2320" stroke-width="0.8"/>
+  <path d="M8 11H24V14H23V17H21V20H18V22H13V20H10V17H8Z" fill="#f6f1ce"/>
+  <path d="M9 12H23V15H22V18H20V20H17V21H14V20H11V17H9Z" fill="#ff6b7a"/>
+  <rect x="12" y="14" width="1" height="2" fill="#3a2320"/>
+  <rect x="19" y="14" width="1" height="2" fill="#3a2320"/>
+  <rect x="13" y="14" width="1" height="1" fill="#fff8f1" opacity="0.85"/>
+  <rect x="20" y="14" width="1" height="1" fill="#fff8f1" opacity="0.85"/>
+  <rect x="15" y="17" width="1" height="1" fill="#7a2230"/>
+  <rect x="16" y="18" width="3" height="1" fill="#7a2230"/>
+  <rect x="19" y="17" width="1" height="1" fill="#7a2230"/>
+  <rect x="14" y="13" width="1" height="1" fill="#6f2528"/>
+  <rect x="21" y="16" width="1" height="1" fill="#6f2528"/>
+</svg>

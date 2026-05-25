@@ -1,0 +1,63 @@
+/* Pixel-art aesthetic - softer/cuter cream background */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+
+:root{
+  --bg1:#fffdf8; /* light cream */
+  --bg2:#fff8e6; /* warm cream */
+  --accent:#ffcc66; /* warm accent */
+  --panel:#fff8e6; /* panel/card background */
+  --ink:#2b2b2b;
+}
+
+html,body,#root{height:100%;}
+body{
+  margin:0; padding:0; background: linear-gradient(180deg,var(--bg1), var(--bg2) 60%); font-family: 'Press Start 2P', monospace; color:var(--ink);
+}
+
+/* subtle paper texture */
+body::after{content:'';position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(rgba(0,0,0,0.01) 1px, transparent 1px);background-size:24px 24px;opacity:0.6}
+
+/* Cards as pixel panels - softer, no heavy black border */
+.sketch-card{background:var(--panel); color:var(--ink); border-radius:8px; padding:18px; border:none; box-shadow: 6px 8px 0 rgba(0,0,0,0.06);}
+
+/* Pixel button - softened */
+.sketch-btn{font-family:'Press Start 2P', monospace; font-size:12px; color:var(--ink); background:linear-gradient(180deg,#fff,#f6efd6); border:3px solid rgba(0,0,0,0.12); padding:12px 18px; display:inline-block; border-radius:6px; box-shadow:6px 6px 0 rgba(0,0,0,0.06)}
+.sketch-btn:active{transform:translate(2px,2px); box-shadow:4px 4px 0 rgba(0,0,0,0.04)}
+
+/* Pixel option look */
+.pixel-option{display:block; text-align:left; background:#fff; color:var(--ink); border:3px solid rgba(0,0,0,0.12); padding:12px; margin-bottom:10px; border-radius:6px}
+
+/* pixel avatar sticker - softer border */
+.sticker{background:transparent; padding:0; display:inline-block; border:none; border-radius:0}
+img{image-rendering: pixelated; image-rendering: crisp-edges}
+
+/* match chips as pixel blobs - softened */
+.match-chip{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:6px;background:#fff;border:2px solid rgba(0,0,0,0.12);color:var(--ink);margin:6px;font-family:'Press Start 2P',monospace}
+
+/* headings */
+h1,h2,h3{font-family:'Press Start 2P',monospace;color:var(--ink)}
+
+/* Centered row utility */
+.center-row{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;align-items:center}
+
+/* Large pixel title that stands out */
+.title-big{
+  font-size:36px;
+  color:var(--ink);
+  background:linear-gradient(180deg,#fffef6,#fff6d9);
+  padding:10px 18px;
+  border-radius:10px;
+  display:inline-block;
+  text-shadow:6px 6px 0 rgba(0,0,0,0.06), 0 0 10px rgba(255,204,102,0.12);
+  box-shadow:8px 8px 0 rgba(0,0,0,0.06);
+  transform:translateY(-12px);
+  border:2px solid rgba(0,0,0,0.06);
+}
+
+/* Result headings */
+.result-name{font-family:'Press Start 2P',monospace;font-size:22px;color:var(--ink);text-shadow:4px 4px 0 rgba(0,0,0,0.04)}
+.result-title{font-family:'Press Start 2P',monospace;font-size:14px;color:#6b583e;margin-top:6px}
+
+/* Traits and match chips more visible */
+.match-chip{padding:8px 14px;border-radius:8px;border:2px solid rgba(0,0,0,0.08);font-size:13px}
+.pixel-option{font-weight:700;color:var(--ink);}
